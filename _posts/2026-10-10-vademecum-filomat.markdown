@@ -132,3 +132,24 @@ Bueno sostiene que "la izquierda" es un **mito**: no hay una unidad real, sino m
 ## Triple dialéctica clases-estados-imperios
 Es un esquema para analizar la estructura social y política. En lugar de reducir todo a "clases", Bueno distingue tres planos en tensión dialéctica: las **clases** (relaciones económicas y de producción), los **estados** (instituciones políticas y jurídicas) y los **imperios** (estructuras de poder global o civilizatorias). Ninguno se reduce a los otros; se codeterminan.
 
+
+
+
+La ponencia de Luis Carlos Martín Jiménez aborda la relación crítica entre la libertad subjetiva y la estructura del mercado pletórico desde las coordenadas del Materialismo Filosófico (a menudo referido en sus círculos como el "filomat").
+Resumen de la ponencia
+
+Martín Jiménez sostiene que nuestra concepción actual de "libertad" no es un concepto abstracto o puramente ético, sino que está involucrado materialmente con el funcionamiento del capitalismo contemporáneo, al que denomina democracia de mercado pletórico. La libertad se interpreta aquí como la capacidad del sujeto para elegir entre una oferta inabarcable de bienes y servicios (mercancías), donde el mercado funciona como el regulador central de la vida social, desplazando funciones tradicionales del Estado.
+Definiciones según el Materialismo Filosófico
+
+Para comprender esta tesis, es crucial distinguir tres conceptos fundamentales del sistema:
+
+<!--    Relaciones (o relaciones de identidad): Son vínculos donde los términos están "totalmente" conectados de manera que el orden o la posición no altera el resultado (ejemplo: la relación de igualdad en matemáticas, donde 2+2 siempre es 4, o la identidad de una moneda con su valor de cambio).-->
+<!--    Conexiones: A diferencia de las relaciones, las conexiones son vínculos parciales, externos y contingentes. Los términos pueden estar conectados pero mantienen su independencia. En el mercado, un comprador y un vendedor están conectados por la transacción, pero no forman un "todo" orgánico; es una conexión mediada por la mercancía.-->
+<!--    Sinecoide: Es un término clave que describe una involucración de partes que no se anulan. Se refiere a un todo cuyas partes están tan íntimamente ligadas (como la piel o una red) que lo que afecta a una parte repercute en las otras, sin que las partes pierdan su naturaleza distintiva. La "involucración sinecoide" entre el sujeto y el mercado significa que el individuo necesita del mercado para ejercer su libertad, y el mercado necesita del sujeto libre (consumidor) para sobrevivir. No pueden separarse sin destruir la estructura que los sostiene.-->
+<!---->
+<!--Ejemplo práctico-->
+<!---->
+<!--    Relación: La ley de oferta y demanda funciona como una estructura relacional que determina el precio. Si el precio sube, la demanda cambia de forma predecible.-->
+<!--    Conexión: El usuario de una red social y la plataforma publicitaria tienen una conexión; el usuario usa el servicio y la plataforma obtiene datos, aunque ambos son entidades distintas y separadas.-->
+<!--    Sinecoide: El smartphone. Es un objeto que ya no es solo una herramienta, sino una extensión sinecoide del sujeto contemporáneo: el usuario vive "en" el mercado a través del dispositivo. Si el sujeto intenta salirse del mercado (ej. renunciar al consumo digital), su "libertad" y capacidad de acción social se ven drásticamente mermadas, porque la estructura del mundo ya está tejida (es sinecoide) con ese mercado.-->
+<!---->
